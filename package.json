@@ -1,0 +1,32 @@
+{
+  "name": "jev-receipts",
+  "version": "0.1.0",
+  "description": "JEV booking layer — receipts for the duke-lab instrument. Hash-chained, deterministic, cross-language contract pinned to fnv1a-64('café Δ 日本語') = 0x024a555471370b18d.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "jev",
+    "quilt",
+    "duke-lab",
+    "receipts",
+    "fnv1a",
+    "witness-log"
+  ],
+  "author": "Casey Digennaro <superinstance@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SuperInstance/duke-lab.git",
+    "directory": "."
+  },
+  "homepage": "https://github.com/SuperInstance/duke-lab",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
